@@ -1,5 +1,9 @@
 # Portfólio de Automações n8n
 
+<p align="center">
+  <img src="./capa.png" alt="Capa n8n Portfolio" width="100%">
+</p>
+
 [![n8n](https://img.shields.io/badge/n8n-FF6D5B?style=flat&logo=n8n&logoColor=white)](https://n8n.io)
 [![License](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 
